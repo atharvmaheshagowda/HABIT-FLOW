@@ -1,0 +1,21 @@
+{
+  "name": "Habit Flow",
+  "short_name": "Habit Flow",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f0c29",
+  "theme_color": "#1e1b4b",
+  "description": "Premium Habit Tracker for High Performance",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
